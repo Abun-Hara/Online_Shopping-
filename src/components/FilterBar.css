@@ -1,0 +1,43 @@
+.filter-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filter-group h3 {
+  margin-right: 0.5rem;
+}
+
+.filter-group button {
+  padding: 0.5rem 1rem;
+  border: 1px solid #0077ff;
+  border-radius: 4px;
+  background-color: white;
+  color: #0077ff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-group button.active {
+  background-color: #0077ff;
+  color: white;
+}
+
+body.dark .filter-group button {
+  background-color: #333;
+  color: #eee;
+  border-color: #888;
+}
+
+body.dark .filter-group button.active {
+  background-color: #444;
+  color: #00bfff;
+}
